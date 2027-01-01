@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Port Gulf Hollow Field Guide</title>
+  <meta name="description" content="Amy's field guide to Port Gulf Hollow: longleaf pines, bark plates, hollow trunks, and things that hiss in the wind.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="kicker">B-SIDE RADIO // FIELD NOTES // VOL. 01</p>
+    <h1>PORT GULF HOLLOW<span class="accent"> FIELD GUIDE</span></h1>
+    <p class="lede">Hi! It's Amy. I keep this guide by hand, one pine at a time. Everything here I have actually logged from the ridge, the pier, or the camp chair. Bring a snack. Be quiet. Listen.</p>
+    <nav class="toc" aria-label="Entries">
+      <a href="#pines">Pine Tops</a>
+      <a href="#trunks">Hollow Trunks</a>
+      <a href="#bark">Bark Plates</a>
+      <a href="#camera">Trail Cam</a>
+      <a href="#log">Field Log</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="pines" class="entry">
+      <h2>01. The Pine Tops That Sway</h2>
+      <p class="tag">Entry type: observation / wind</p>
+      <p>On still days the longleaf crowns move, but the trunks do not. I stood on the ridge and watched the top third of the pines lean and come back, lean and come back, while the trunks stood like they were waiting for a bus. It looks wrong until you notice the wind is only up high.</p>
+      <div class="timer-box">
+        <p class="timer-label">Sway timer (tap to time a sway from the grass)</p>
+        <p class="timer-read" id="swayRead">0.00 s</p>
+        <button id="swayBtn" type="button">START / STOP</button>
+        <p class="small">Tip: watch one crown against the sky. Count from the moment it starts leaning back.</p>
+      </div>
+    </section>
+
+    <section id="trunks" class="entry">
+      <h2>02. Hollow Trunks (Knock Test)</h2>
+      <p class="tag">Entry type: method / tapping</p>
+      <p>Some longleaf trunks sound hollow when you tap them. Dull and solid is usually good wood. A hollow note means the heart has rotted out and something may have moved in. I keep a tally of which ones ring. Knock gently. Be polite to the tree.</p>
+      <div class="knock-box">
+        <p class="small">Tap the trunk below to hear what it says (it is a synth, not a real tree).</p>
+        <button class="knock" data-note="180" type="button">SOLID</button>
+        <button class="knock" data-note="320" type="button">MEDIUM</button>
+        <button class="knock" data-note="90" type="button">HOLLOW</button>
+      </div>
+    </section>
+
+    <section id="bark" class="entry">
+      <h2>03. Bark Plates by the Longleaf Row</h2>
+      <p class="tag">Entry type: evidence / physical</p>
+      <p>Longleaf bark comes off in big plates, shaped like puzzle pieces someone threw down a well. Some plates had scratches that ran the same direction for a full arm span. I photographed them and logged each row. Probably a raccoon. Probably. I am writing "probably" in pencil.</p>
+      <ul class="checklist">
+        <li>Plates found: many</li>
+        <li>Scratch direction: mostly downhill</li>
+        <li>Suspected culprit: raccoon (unconfirmed)</li>
+      </ul>
+    </section>
+
+    <section id="camera" class="entry">
+      <h2>04. Trail Cam Card Swap</h2>
+      <p class="tag">Entry type: maintenance / log</p>
+      <p>Swapped the SD card in the trail cam by the longleaf row. Most of the frames were pines, fog, and one very confident armadillo. I left the cam facing the same gap between trunks so the next set lines up. Consistency is the whole game.</p>
+    </section>
+
+    <section id="log" class="entry">
+      <h2>05. Field Log</h2>
+      <p class="tag">Live entries, newest first</p>
+      <ol class="log" id="logList">
+        <li>Logged the hiss from the pine tops while sitting still in the camp chair.</li>
+        <li>Logged how pine tops sway while the trunks stay still, timed from the grass.</li>
+        <li>Logged which longleaf trunks sound hollow when tapped.</li>
+        <li>Logged the pine tops swaying above still trunks from the ridge.</li>
+        <li>Logged the trail cam card swap and the bark plates by the longleaf row.</li>
+      </ol>
+      <form id="logForm" class="add-log">
+        <label for="newEntry" class="small">Add a sighting (saved in your browser only)</label>
+        <input id="newEntry" type="text" maxlength="140" placeholder="Something I saw, heard, or smelled...">
+        <button type="submit">LOG IT</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Written and logged by Amy. Hosted on B-Side Radio, Port Gulf Hollow.</p>
+    <p>Come say hi at <a href="https://amys.town" target="_blank" rel="noopener">amys.town</a></p>
+    <p class="small">No trackers. No cookies. Just pines.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
